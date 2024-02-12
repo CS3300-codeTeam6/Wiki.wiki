@@ -1,8 +1,1 @@
-<ul>
-  <li> www.google.com
-    <ul>
-      <li>www.bing.com</li>
-      <li>Sub-page two</li>
-    </ul>
-</li>
-</ul>
+[Go to Step 2](Wiki/sub page 2)
