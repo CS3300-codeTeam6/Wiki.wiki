@@ -1,1 +1,1 @@
-[Guided Exploration 2](wiki/Guided Exploration 2)
+Guided Exploration 2
