@@ -1,4 +1,4 @@
-# Ryan
+# Ryan Fuller
 # Django has configuration options for HTML templates. 
 ## In this first task we will create templates for our app.
 * Create a folder called "templates" in the portfolio app
