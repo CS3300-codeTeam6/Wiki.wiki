@@ -1,4 +1,4 @@
-# Cole
+# Cole Hajde
 # Section 2.4 of GE02
 
 ## Open Django_project > urls.py
