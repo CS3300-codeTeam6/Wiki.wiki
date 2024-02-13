@@ -13,7 +13,7 @@ Upon completion the directory should look like the following image:
 ## Ensuring Django can find these Static files
 * Update the "settings.py" file at the top with the following code: 
 
-```bash
+```python
 import os 
 from pathlib import Path
 ```
