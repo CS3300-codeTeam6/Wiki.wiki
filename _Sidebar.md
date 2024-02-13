@@ -1,4 +1,4 @@
-#Home
+# Home
 ### [Go Home](https://github.com/CS3300-codeTeam6/Wiki/wiki)
 # Guided Exploration 2
 ### [2.1 Create virtual Environment and Django Project](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE-2.1-Create-virtual-Environment-and-Django-Project) 
