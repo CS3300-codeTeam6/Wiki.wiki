@@ -22,7 +22,8 @@
 >  'django.contrib.contenttypes',
 >  'django.contrib.sessions',
 >  'django.contrib.messages',
->  'Django.contrib.staticfiles',
+>  'django.contrib.staticfiles',
+>  'django.contrib.admin',
 > #  # Add your app name here
 >  'portfolio_app', 
 >  ]
