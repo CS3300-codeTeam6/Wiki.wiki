@@ -1,14 +1,13 @@
-### Craig Lillemon
-# Step 1 create a branch called Sprint01 with these commands
->  git branch Sprint01
+# Craig Lillemon
+## Step 1 create a branch called Sprint01 with these commands
+```bash
+git branch Sprint01
+git checkout Sprint01
+git status
+git branch
+```
 
->  git checkout 'Sprint01’
-
->  git branch
-
-> git status
-
-# Step 2 go into directory and start virtual environment
+## Step 2 go into directory and start virtual environment
 > cd cs3300
 > cd portfolio
 ## Windows
