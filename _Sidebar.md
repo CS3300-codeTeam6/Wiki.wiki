@@ -2,10 +2,10 @@
 ### [Go Home](https://github.com/CS3300-codeTeam6/Wiki/wiki)
 
 # Guided Exploration 3
-### [2.1 Create virtual Environment and Django Project]() 
-### [2.2 Create local Git and Github Repository]()
-### [2.3 Create Portfolio App]()
-### [2.4 Define URL path and View]()
+### [2.1 Set Up Database and Migrations]() 
+### [2.2 Create SuperUser and Login to Admin Panel]()
+### [2.3 Create Student Model]()
+### [2.4 Models and Relationships]()
 
 # Guided Exploration 2
 ### [2.1 Create virtual Environment and Django Project](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE-2.1-Create-virtual-Environment-and-Django-Project) 
