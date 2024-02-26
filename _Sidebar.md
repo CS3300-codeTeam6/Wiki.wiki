@@ -3,7 +3,7 @@
 
 # Guided Exploration 3
 ### [2.1 Set Up Database and Migrations]() 
-### [2.2 Create SuperUser and Login to Admin Panel]()
+### [2.2 Create SuperUser and Login to Admin Panel](https://github.com/CS3300-codeTeam6/Wiki/wiki/2.2-Create-SuperUser-and-Login-to-Admin-Panel)
 ### [2.3 Create Student Model]()
 ### [2.4 Models and Relationships]()
 
