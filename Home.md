@@ -1,4 +1,4 @@
 ## Welcome to the Wiki of Code Team 6!
-Scrum Lead: Ryan \
-Tech Lead: Cole \
-Scrum Team Members: Tandon, Craig
+Scrum Lead: Craig \
+Tech Lead: Tandon \
+Scrum Team Members: Ryan, Cole
