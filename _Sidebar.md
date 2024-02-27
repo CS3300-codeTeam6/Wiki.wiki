@@ -13,4 +13,4 @@
 ### [2.3 Create Portfolio App](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE02-2.3-Create-Portfolio-App)
 ### [2.4 Define URL path and View](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE02-2.4-Define-URL-path-and-View)
 ### [2.5 Create HTML Template](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE02-2.5-Create-HTML-Template)
-### [2.6 Add Static Files](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE02-2.6-Add-Static-Files)
+### [2.6 Add Static Files](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE2-2.6-Add-Static-Files)
