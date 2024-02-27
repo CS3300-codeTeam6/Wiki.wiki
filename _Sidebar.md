@@ -4,7 +4,7 @@
 # Guided Exploration 3
 ### [2.1 Set Up Database and Migrations](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work%E2%80%90in%E2%80%90Progress%E2%80%90Status) 
 ### [2.2 Create SuperUser and Login to Admin Panel](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE03-2.2-Create-SuperUser-and-Login-to-Admin-Panel)
-### [2.3 Create Student Model](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work%E2%80%90in%E2%80%90Progress%E2%80%90Status)
+### [2.3 Create Student Model](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE03-2.4-Models-and-Relationships)
 ### [2.4 Models and Relationships](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work%E2%80%90in%E2%80%90Progress%E2%80%90Status)
 
 # Guided Exploration 2
