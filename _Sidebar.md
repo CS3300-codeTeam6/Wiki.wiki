@@ -7,8 +7,7 @@
 ### [Style and Homepage](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
 ### [Portfolio Details and Create/Update Project Form](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
 ### [Delete Form and Student List](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
-### [Student Detail Page](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
-### [Portfolio Form Update](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
+### [Student Detail Page and Portfolio Form Update](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
 
 # Guided Exploration 3
 ### [2.1 Set Up Database and Migrations](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE03-2.1-Set-Up-Database-and-Migrations#21-set-up-database-and-migrations) 
