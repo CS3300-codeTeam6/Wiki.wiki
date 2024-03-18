@@ -132,25 +132,6 @@ class PortfolioDetailView(DetailView):  # new line
 <p><strong>Portfolio Active:</strong> {{ portfolio.is_active }}</p>
 <p><strong>About:</strong> {{ portfolio.about }}</p>
 <p><strong>Contact Email:</strong> {{ portfolio.email }}</p>
-
-<h2><i class="fas fa-clipboard"></i> Projects</h2>
-<!-- Add a for loop for Projects-->
-{% if Projects %}
-    {% for project in Projects %}
-        <div class="card"  style="width: 25rem;">
-            <div class="card-header">
-                {{ project.title }}
-            </div>
-            <div class="card-body">
-                <h5>Description:</h5> <br>
-                {{project.description}}
-            </div>
-        </div>
-    {% endfor %}
-{% else %}
-<p>There are no projects.</p>
-{% endif %}
-<!-- Add more fields as needed -->
 {% endblock %}
 ```
 ## Finished Product
