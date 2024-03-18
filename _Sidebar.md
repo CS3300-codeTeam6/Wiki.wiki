@@ -4,8 +4,8 @@
 
 # Guided Exploration 4
 ### [Bootstrap Setup](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
-### [Style and Homepage](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
-### [Portfolio Details and Create/Update Project Form](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
+### [Style](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
+### [Home Page, Portfolio Details, and Create/Update Project Form](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE04-Home-Page)
 ### [Delete Form and Student List](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
 ### [Student Detail Page and Portfolio Form Update](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
 
