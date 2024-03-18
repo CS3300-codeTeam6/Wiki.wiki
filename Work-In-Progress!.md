@@ -10,9 +10,10 @@
 
 
 
-### Bold letters
-<p> Bold Letters are great ways to highlight areas to people without changing color or size, </p>
-<strong>Major: </strong> <p> By using strong commands between the information you want to bold, it may create and easier time understanding the differences of information </p>
+### Headers
+<p> Headers are great ways to change the size of the letters, so that way information like titles may be shown more effectively 
+h1 /h1</p>
+ <p> By using strong commands between the information you want to bold, it may create and easier time understanding the differences of information </p>
 
 ### Active links to information to specific information you wish to see
 <p> By displaying the list of information you wish to see, as well as a link this may be able to guide people to relevant information of a specified item </p>
