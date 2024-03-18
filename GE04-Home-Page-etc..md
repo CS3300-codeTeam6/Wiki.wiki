@@ -72,8 +72,8 @@ path('portfolio/<int:pk>/', views.PortfolioDetailView.as_view(), name='portfolio
 ```
 
 ## Finished product
-### The Update button comes at a later step. The cards and icons are optional.
-<img src="https://github.com/CS3300-codeTeam6/Wiki/assets/92405484/eea23487-bd36-4aa6-8ad4-eae9a6d25a54" width="700">
+### The cards and icons are optional.
+<img src="https://github.com/CS3300-codeTeam6/Wiki/assets/92405484/90edee27-243b-4ab9-b563-d76abdb4f22b" width="700">
 
 # Portfolio Details
 ## Step 1: Create the forms.py
@@ -154,8 +154,7 @@ class PortfolioDetailView(DetailView):  # new line
 {% endblock %}
 ```
 ## Finished Product
-### The New Project Form is made in another step.
-<img src="https://github.com/CS3300-codeTeam6/Wiki/assets/92405484/f08fcc63-b919-4299-8584-b6341a15b816" width="500">
+<img src="https://github.com/CS3300-codeTeam6/Wiki/assets/92405484/61b3d1cf-2da3-4209-a86c-e410ad4ebf34" width="500">
 
 # Create/Update Project Form
 ## Step 1: Create the View
@@ -212,6 +211,98 @@ def createProject(request, pk):
     context = {'form': form, 'action': 'Add', 'object_type': 'Project'}
     return render(request, 'portfolio_app/project_form.html', context)
 ```
-## Step 3: 
+## Step 3: Create the Project Form
+- We define a ProjectForm class that inherits from Django's ModelForm. This form will be used to create and update Project instances.
+
+- Inside ProjectForm, we define a nested Meta class where we specify the model to use (Project) and the fields to include in the form (title and description).
+
+- The ProjectForm is needed to allow users to create or update Project instances. Using a ModelForm, we can automatically generate a form based on the Project model, and Django will handle creating or updating Project instances when the form is submitted. This saves us from manually handling the form submission and validation process.
+
+### forms.py
+```python
+class ProjectForm(ModelForm):
+    class Meta:
+        model = Project
+        fields =  ('title', 'description',)
+```
+
+## Step 4: Create the URLs
+- The first path function defines the URL pattern for the createProject view. `<int:pk>` is a placeholder for a portfolio's primary key (id). When a user navigates to this URL, the createProject view is called, and the primary key of the portfolio is passed to the view as an argument.
+
+- The second path function defines the URL pattern for the ProjectUpdateView view. The `as_view()` method is used because ProjectUpdateView is a class-based view.
+
+### urls.py
+```python
+# create project
+path('portfolio/<int:pk>/project/create/', views.createProject, name='create-project'),
+# update project
+path('project/<int:pk>/update/', views.ProjectUpdateView.as_view(), name='update-project'),
+```
 
 
+## Update portfolio details with projects and buttons
+- The first few lines display a header "Projects" and a button to create a new project.
+
+- The `{% if Projects %}` tag checks if the Projects context variable is not empty.
+- The href attributes of the update button is set to the URLs for the update-project views, respectively, with the id of the current project passed as an argument.
+
+### portfolio_detail.html
+```html
+<div class="row align-items-center">
+    <div class="col-2">
+        <h2 class="mb-0 p-1"><i class="fas fa-clipboard"></i> Projects </h2>
+    </div>
+    <div class="col-1 text-right">
+        <a href="{% url 'create-project' portfolio.id %}" class="btn btn-success">New</a>
+    </div>
+</div>
+ <!-- Add a for loop for Projects-->
+{% if Projects %}
+    {% for project in Projects %}
+        <div class="card mb-3"  style="width: 25rem; ">
+            <div class="card-header">
+                {{ project.title }}
+            </div>
+            <div class="card-body">
+                <h5>Description:</h5>
+                <p style="margin-top: 5px;">{{project.description}}</p>
+            <!-- Add update and delete button-->
+            <br>
+            <a href="{% url 'update-project' project.id %}" class="btn btn-primary">Update</a>
+            </div>
+        </div>
+    {% endfor %}
+{% else %}
+<p>There are no projects.</p>
+{% endif %}
+```
+## Create the Project HTML
+
+### project_form.html
+- This HTML may look sparse, but the Django views are doing the heavy lifting.
+```html
+{% extends 'portfolio_app/base_template.html' %}
+
+{% block content %}
+    <h2>{{ action }} {{ object_type }}</h2>
+    
+    <form action="" method="POST">
+        {% csrf_token %}
+        {% for field in form %}
+        <div class="form-group row">
+            <label for="{{ field.id_for_label }}" class="col-sm-2 col-form-label">{{ field.label }}</label>
+            <div class="col-sm-10">
+                {{ field }}
+            </div>
+        </div>
+        {% endfor %}
+        <input class="btn btn-primary" type="submit" value="Submit">
+    </form>
+{% endblock %}
+```
+
+## Finished Product
+### The icon is optional.
+<img src="https://github.com/CS3300-codeTeam6/Wiki/assets/92405484/ad22d7b8-bf12-4915-b4af-93c375e64f74" width="300">
+<img src="https://github.com/CS3300-codeTeam6/Wiki/assets/92405484/e3fd58b4-d838-4e3f-bc58-e90cf56626c4" width="300">
+<img src="https://github.com/CS3300-codeTeam6/Wiki/assets/92405484/8a1addfe-8602-47de-a0fd-e3a33a6fa629" width="450">
