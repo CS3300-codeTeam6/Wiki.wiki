@@ -62,3 +62,17 @@ def index(request):
 {% endblock %}
 ```
 
+## Step 4: Add the URL
+- Add the URL to the portfolio details navigated through the view button
+
+### urls.py
+```python
+# view for viewing portfolio
+path('portfolio/<int:pk>/', views.PortfolioDetailView.as_view(), name='portfolio-detail'),
+```
+
+## Finished product
+### The Update button comes at a later step. The cards and icons are optional.
+<img src="https://github.com/CS3300-codeTeam6/Wiki/assets/92405484/eea23487-bd36-4aa6-8ad4-eae9a6d25a54" width="700">
+
+
