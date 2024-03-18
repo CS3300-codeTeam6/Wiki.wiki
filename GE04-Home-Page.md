@@ -1,10 +1,5 @@
 # Tandon Jenkins
-Portfolio Details
-Display fields and buttons
-●	Title, active, about, contact email
-●	Button to create a new project
-●	List of projects with view, update and delete buttons
-
+# Home Page
 ## Step 1: Query Active Portfolios
 - We start by creating a query to fetch all active portfolios. We use Django's select_related method on the Student model to perform an SQL join on the related Portfolio model. 
 - We then chain the filter method to our query to filter the results. We only want portfolios where portfolio__is_active is True, meaning the portfolio is active. The result of this query is a QuerySet, which is Django's representation of a database query. 
