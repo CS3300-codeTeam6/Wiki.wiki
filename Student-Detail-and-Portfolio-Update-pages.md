@@ -14,6 +14,9 @@ We can access the student attributes easily using the dot (.) operator.
 ```
 <p class="card-text"><strong>Major:</strong> {{ student.get_major_display }}</p>
 ```
+Here is our new page!
+
+![Student Details page](https://github.com/CS3300-codeTeam6/Wiki/assets/143020119/bdc14377-f0ac-4978-a127-71836ae6e3c3)
 
 To view the portfolio, we follow a similar pattern, with a few changes. The portfolio title should be a link leading to the portfolio detail page. For this, we can use this href line:  
 
@@ -76,6 +79,10 @@ Here is what we need:
 </div>
 {% endblock %}
 ```
+Here is our portfolio details page!
+
+![Portfolio Details page](https://github.com/CS3300-codeTeam6/Wiki/assets/143020119/7a2e2a9d-14b2-45b2-a793-184c6e23ae52)
+
 
 # Next, we should edit our urls.py to link these pages together! 
 We should have url for the portfolio detail already created from earlier, but we need to add the portfolio update view and the student detail view urls. Here is how it should look:
@@ -114,6 +121,11 @@ class PortfolioUpdateView(UpdateView):
 ```
 
 Here, we specify the fields the user will be able to edit which are directly linked to the attributes for the portfolio object as defined in forms.py
+
+And here is our portfolio update page!
+
+![Portfolio Update page](https://github.com/CS3300-codeTeam6/Wiki/assets/143020119/82aaacca-5ac1-4420-ab99-e1280602851d)
+
 
 # Now that we’ve completed all the steps, we should push! 
 To check the changes we’ve made:
