@@ -3,7 +3,6 @@
 
 
 # Guided Exploration 4
-### [Bootstrap Setup](https://github.com/CS3300-codeTeam6/Wiki/wiki/Work-In-Progress!)
 ### [Style](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE04-Style)
 ### [Home Page, Portfolio Details, and Create/Update Project Form](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE04-Home-Page-etc.)
 ### [Delete Form and Student List](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE04-Delete-Form-and-Student-List)
