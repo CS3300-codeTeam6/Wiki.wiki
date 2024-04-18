@@ -1,6 +1,6 @@
 # Home
 ### [Go Home](https://github.com/CS3300-codeTeam6/Wiki/wiki)
-#Final Sprint
+
 
 
 # Guided Exploration 4
