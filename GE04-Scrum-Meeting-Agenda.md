@@ -10,27 +10,32 @@ Stand up meeting.
 
 Agenda:
 Start recording
-Begin with basic introduction, GE name, date, and reason for meeting. Show the
-agenda on the screen.
+Begin with basic introduction, GE name, date, and reason for meeting. Show the agenda on the screen.
 State if any members were unable to join for the meeting.
-1
+
 Start basic catch-up:
+
 Ryan:
 Work completed so far:
 To do:
 Blockers:
+
 Tandon:
 Work completed so far:
 To do:
 Blockers:
+
 Craig:
 Work completed so far:
 To do:
 Blockers:
+
 Cole:
 Work completed so far:
 To do:
 Blockers:
+
 Questions or concerns from the group:
+
 Conclusion
 End recording
