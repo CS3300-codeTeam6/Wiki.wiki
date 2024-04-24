@@ -1,12 +1,19 @@
 Title: GE04 Due 3/18/24
+
 Team Name: Code Team 6
+
 Scrum Coach: Cole Hajde
+
 Tech Lead: Ryan Fuller
+
 Team Members: Tandon Jenkins, Craig Lillimon
+
 Scrum Synchronous Stand Up Meeting: 3/13/24 @ 11am. Osborne Center for
 Science & Engineering meeting open area.
+
 Asynchronous team check in schedule: Thursday / Sunday after Synchronous
 Stand up meeting.
+
 
 Agenda:
 Start recording
