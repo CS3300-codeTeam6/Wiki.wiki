@@ -15,19 +15,24 @@ State if any members were unable to join for the meeting.
 
 Start basic catch-up:
 
+
 Ryan:
+
 Work completed so far:
 
 To do:
 
 Blockers:
+
 
 Tandon:
+
 Work completed so far:
 
 To do:
 
 Blockers:
+
 
 Craig:
 Work completed so far:
@@ -36,7 +41,9 @@ To do:
 
 Blockers:
 
+
 Cole:
+
 Work completed so far:
 
 To do:
