@@ -2,8 +2,8 @@
 ### [Go Home](https://github.com/CS3300-codeTeam6/Wiki/wiki)
 
 
-Last GE
-[Role Based Permissions](https://github.com/CS3300-codeTeam6/Wiki/wiki/Role-based-permission)
+# Last GE
+# [Role Based Permissions](https://github.com/CS3300-codeTeam6/Wiki/wiki/Role-based-permission)
 
 
 # Guided Exploration 4
