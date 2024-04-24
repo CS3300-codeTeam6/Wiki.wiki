@@ -17,22 +17,30 @@ Start basic catch-up:
 
 Ryan:
 Work completed so far:
+
 To do:
+
 Blockers:
 
 Tandon:
 Work completed so far:
+
 To do:
+
 Blockers:
 
 Craig:
 Work completed so far:
+
 To do:
+
 Blockers:
 
 Cole:
 Work completed so far:
+
 To do:
+
 Blockers:
 
 Questions or concerns from the group:
