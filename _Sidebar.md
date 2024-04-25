@@ -4,7 +4,7 @@
 
 # Last Guided Exploration
 ### [Role Based Permissions](https://github.com/CS3300-codeTeam6/Wiki/wiki/Role-based-permission)
-
+### [Unit Testing](https://github.com/CS3300-codeTeam6/Wiki/wiki/Unit-Testing)
 
 # Guided Exploration 4
 ### [Style](https://github.com/CS3300-codeTeam6/Wiki/wiki/GE04-Style)
